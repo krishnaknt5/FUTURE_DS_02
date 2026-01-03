@@ -12,13 +12,6 @@ Efficiency Metrics: What were the average Click-Through Rates (CTR) and Cost Per
 
 Financial Impact: What was the Return on Investment (ROI) for the total ad spend?
 
-Optimization: What data-driven recommendations can be made for future campaigns?
-Metric,Definition,Why it Matters
-Impressions,Number of times the ad was on screen.,Measures brand awareness.
-Reach,Total unique users who saw the ad.,Measures audience breadth.
-CTR,(Clicks / Impressions) × 100.,Measures ad relevance and interest.
-CPC,(Total Cost / Clicks).,Measures the price of user action.
-ROI,(Revenue - Cost) / Cost.,Measures the profitability of the campaign.
 
 ✅ Learning Outcomes
 By completing this project, I have demonstrated proficiency in:
